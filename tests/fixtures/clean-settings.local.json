@@ -1,0 +1,1 @@
+{"permissions":{"allow":["Bash(npm run *)","Bash(npm test)","Bash(git status)","Bash(python3 -m pytest tests/)"],"deny":["Bash(rm -rf /)"]}}
